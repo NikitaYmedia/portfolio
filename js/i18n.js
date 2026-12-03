@@ -1,8 +1,9 @@
-/* Language switcher: English (default), Deutsch, Dansk, Українська.
+/* Language switcher: Dansk (default) and English.
+   The old German/Ukrainian columns in ROWS are kept but not offered in the switcher.
    English text lives in the HTML. Every element whose text matches a key below gets translated.
    To fix or add a translation, edit the row: [English, German, Danish, Ukrainian]. */
 (function () {
-    var LANGS = ['en', 'de', 'da', 'uk'];
+    var LANGS = ['da', 'en'];
     var LOCALE = { en: 'en-GB', de: 'de-DE', da: 'da-DK', uk: 'uk-UA' };
 
     var ROWS = [
@@ -251,12 +252,133 @@
         ["Curated Minimalist Architecture", "Kuratierte minimalistische Architektur", "Kurateret minimalistisk arkitektur", "Відібрана мінімалістична архітектура"]
     ];
 
+
+    /* Small-business pages (index + privacy policy): [English, Dansk] */
+    var ROWS_DA = [
+        ["Nikita Yeltsov — Websites for small businesses in Denmark", "Nikita Yeltsov — Hjemmesider til små virksomheder i Danmark"],
+        ["Simple, fast websites for salons, cafés, workshops and other small businesses in Denmark. A one-page site from 2,500 kr., ready in 1–3 days.", "Enkle, hurtige hjemmesider til frisører, caféer, værksteder og andre små virksomheder i Danmark. En one-page hjemmeside fra 2.500 kr., klar på 1–3 dage."],
+        ["Web developer", "Webudvikler"],
+        ["Prices", "Priser"],
+        ["Examples", "Eksempler"],
+        ["How it works", "Sådan foregår det"],
+        ["Call me", "Ring til mig"],
+        ["Websites for small businesses", "Hjemmesider til små virksomheder"],
+        ["A website that brings you customers.", "En hjemmeside, der giver dig kunder."],
+        ["I'm Nikita, a web developer in Denmark. I build simple, fast websites for salons, cafés, workshops and other local businesses. A one-page site is ready in 1–3 days.", "Jeg hedder Nikita og er webudvikler i Danmark. Jeg laver enkle, hurtige hjemmesider til frisører, caféer, værksteder og andre lokale virksomheder. En one-page hjemmeside er klar på 1–3 dage."],
+        ["See prices", "Se priser"],
+        ["One-page site", "One-page hjemmeside"],
+        ["1–3 days", "1–3 dage"],
+        ["Price from", "Pris fra"],
+        ["Web developer in Denmark", "Webudvikler i Danmark"],
+        ["Why a website?", "Hvorfor en hjemmeside?"],
+        ["Customers search before they call", "Kunderne søger, før de ringer"],
+        ["Most people look you up on their phone before they book, call or drop by.", "De fleste slår dig op på mobilen, før de booker, ringer eller kigger forbi."],
+        ["A clear website shows what you offer, what it costs and how to reach you — so new customers choose you instead of the place next door.", "En tydelig hjemmeside viser, hvad du tilbyder, hvad det koster, og hvordan man fanger dig — så nye kunder vælger dig frem for naboen."],
+        ["Mobile", "Mobil"],
+        ["Looks good on every phone", "Ser godt ud på alle telefoner"],
+        ["Fast loading and easy to read on mobile, tablet and computer.", "Hurtig og nem at læse på mobil, tablet og computer."],
+        ["Easy to reach you", "Nemt at kontakte dig"],
+        ["Call button, address with map, opening hours and a link to your booking.", "Ring-knap, adresse med kort, åbningstider og link til din booking."],
+        ["Google", "Google"],
+        ["Easier to find on Google", "Nemmere at finde på Google"],
+        ["Correct titles, descriptions and structure, so Google understands what you offer and where.", "Rigtige titler, beskrivelser og struktur, så Google forstår, hvad du tilbyder, og hvor du ligger."],
+        ["Clear prices, no surprises", "Klare priser, ingen overraskelser"],
+        ["You get a fixed price before I start. The prices below are starting prices — the final price depends on how much content and how many pages you need.", "Du får en fast pris, før jeg går i gang. Priserne herunder er startpriser — den endelige pris afhænger af, hvor meget indhold og hvor mange sider du har brug for."],
+        ["Start", "Start"],
+        ["Standard", "Standard"],
+        ["Plus", "Plus"],
+        ["from", "fra"],
+        ["Business site", "Firmahjemmeside"],
+        ["Site with booking", "Hjemmeside med booking"],
+        ["One page with your services, prices and opening hours", "Én side med dine ydelser, priser og åbningstider"],
+        ["Address, map and call button", "Adresse, kort og ring-knap"],
+        ["Works on mobile and computer", "Virker på mobil og computer"],
+        ["Danish or English", "Dansk eller engelsk"],
+        ["Ready in 1–3 days", "Klar på 1–3 dage"],
+        ["Everything in Start", "Alt i Start"],
+        ["Up to 5 pages (e.g. services, gallery, about, contact)", "Op til 5 sider (fx ydelser, galleri, om os, kontakt)"],
+        ["Danish and English", "Dansk og engelsk"],
+        ["Basic Google setup (titles, descriptions, map)", "Grundlæggende Google-opsætning (titler, beskrivelser, kort)"],
+        ["Ready in about 1 week", "Klar på ca. 1 uge"],
+        ["Everything in Standard", "Alt i Standard"],
+        ["Online booking or a link to your booking system", "Online booking eller link til dit bookingsystem"],
+        ["Reviews section", "Sektion med anmeldelser"],
+        ["Help with your Google Business profile", "Hjælp med din Google-virksomhedsprofil"],
+        ["Ready in 1–2 weeks", "Klar på 1–2 uger"],
+        ["All packages include 30 days of free small fixes after launch. Domain and hosting are paid by you directly to the provider — I help you set it up. Already have a website? I can also update or redesign it — ask for a price.", "Alle pakker inkluderer 30 dages gratis små rettelser efter lancering. Domæne og hosting betaler du direkte til udbyderen — jeg hjælper dig med at sætte det op. Har du allerede en hjemmeside? Jeg kan også opdatere eller redesigne den — spørg efter en pris."],
+        ["Websites I have built", "Hjemmesider, jeg har lavet"],
+        ["A real client site and concept sites, so you can see what your website could look like.", "En rigtig kundehjemmeside og konceptsider, så du kan se, hvordan din hjemmeside kunne se ud."],
+        ["Real client", "Rigtig kunde"],
+        ["Cleaning company · Denmark", "Rengøringsfirma · Danmark"],
+        ["Live website", "Aktiv hjemmeside"],
+        ["Website for a cleaning company", "Hjemmeside til et rengøringsfirma"],
+        ["The company's main website today. A clear, simple site that explains the services and makes it easy for customers to get in touch.", "Firmaets hovedhjemmeside i dag. En klar og enkel side, der forklarer ydelserne og gør det nemt for kunderne at tage kontakt."],
+        ["See the website", "Se hjemmesiden"],
+        ["Concept", "Koncept"],
+        ["Hair salon", "Frisørsalon"],
+        ["Concept project", "Konceptprojekt"],
+        ["Website for a hair salon", "Hjemmeside til en frisørsalon"],
+        ["Services and prices, team, photo gallery and online booking — an example of what a salon website can look like.", "Ydelser og priser, team, billedgalleri og online booking — et eksempel på, hvordan en salonhjemmeside kan se ud."],
+        ["Real estate", "Ejendomme"],
+        ["Website with catalogue and filters", "Hjemmeside med katalog og filtre"],
+        ["A multi-page site with a property catalogue, search filters, detail pages and a language switcher.", "En hjemmeside med flere sider: boligkatalog, søgefiltre, detaljesider og sprogskift."],
+        ["More projects", "Flere projekter"],
+        ["Client sites, concepts and technical projects.", "Kundesider, koncepter og tekniske projekter."],
+        ["See all projects", "Se alle projekter"],
+        ["From first call to finished website", "Fra første opkald til færdig hjemmeside"],
+        ["Step 01", "Trin 01"], ["Step 02", "Trin 02"], ["Step 03", "Trin 03"], ["Step 04", "Trin 04"],
+        ["A short talk", "En kort snak"],
+        ["We talk for 15 minutes about your business and what the website should do. Free and without obligation.", "Vi taler i 15 minutter om din virksomhed, og hvad hjemmesiden skal kunne. Gratis og uforpligtende."],
+        ["Fixed price", "Fast pris"],
+        ["You get a clear offer with a fixed price and a date. You send texts, logo and photos — or I help you with them.", "Du får et klart tilbud med fast pris og dato. Du sender tekster, logo og billeder — eller jeg hjælper dig med dem."],
+        ["You see it before launch", "Du ser den før lancering"],
+        ["You get a preview link and can ask for changes until you are happy.", "Du får et link til en forhåndsvisning og kan bede om ændringer, indtil du er tilfreds."],
+        ["Launch and support", "Lancering og support"],
+        ["The website goes online on your domain. Small fixes are free for 30 days.", "Hjemmesiden går online på dit domæne. Små rettelser er gratis i 30 dage."],
+        ["What clients say", "Det siger kunderne"],
+        ["Let's talk about your website.", "Lad os tale om din hjemmeside."],
+        ["Call or write — I usually answer the same day. The first talk is free and without obligation.", "Ring eller skriv — jeg svarer som regel samme dag. Den første snak er gratis og uforpligtende."],
+        ["All of Denmark", "Hele Danmark"],
+        ["Write an email", "Skriv en e-mail"],
+        ["Web developer in Denmark. Simple, fast websites for small businesses.", "Webudvikler i Danmark. Enkle, hurtige hjemmesider til små virksomheder."],
+        ["Pages", "Sider"],
+        ["All projects", "Alle projekter"],
+        ["Privacy policy", "Privatlivspolitik"],
+
+        // privacy policy page
+        ["Privacy policy – Nikita Yeltsov", "Privatlivspolitik – Nikita Yeltsov"],
+        ["How Nikita Yeltsov handles personal data on this website.", "Sådan behandler Nikita Yeltsov personoplysninger på denne hjemmeside."],
+        ["Privacy", "Privatliv"],
+        ["Last updated: December 2026", "Senest opdateret: december 2026"],
+        ["Who is responsible for your data", "Hvem er ansvarlig for dine data"],
+        ["Nikita Yeltsov, web developer in Denmark.", "Nikita Yeltsov, webudvikler i Danmark."],
+        ["Email:", "E-mail:"],
+        ["Phone:", "Telefon:"],
+        ["What data I collect", "Hvilke data jeg indsamler"],
+        ["This website has no contact form, no newsletter and no tracking. I only receive personal data when you contact me yourself by phone or email. Then I get your name, phone number or email address and what you write to me.", "Denne hjemmeside har ingen kontaktformular, intet nyhedsbrev og ingen sporing. Jeg modtager kun personoplysninger, når du selv kontakter mig på telefon eller e-mail. Så får jeg dit navn, telefonnummer eller din e-mailadresse og det, du skriver til mig."],
+        ["Why I use it", "Hvorfor jeg bruger dem"],
+        ["I use your data only to answer your enquiry, make an offer and do the work we agree on. The legal basis is your request and our agreement (GDPR article 6(1)(b)).", "Jeg bruger kun dine data til at besvare din henvendelse, give et tilbud og udføre det arbejde, vi aftaler. Retsgrundlaget er din henvendelse og vores aftale (databeskyttelsesforordningens artikel 6, stk. 1, litra b)."],
+        ["How long I keep it", "Hvor længe jeg gemmer dem"],
+        ["Enquiries that do not lead to an agreement are deleted after 12 months at the latest. Data about completed work is kept as long as the accounting rules require.", "Henvendelser, der ikke fører til en aftale, slettes senest efter 12 måneder. Oplysninger om udført arbejde gemmes så længe, som bogføringsreglerne kræver."],
+        ["Cookies and storage", "Cookies og lagring"],
+        ["This website does not use cookies for statistics or marketing. Your choice of language is saved in your browser (local storage) so the site remembers it. You can delete it in your browser settings.", "Denne hjemmeside bruger ikke cookies til statistik eller markedsføring. Dit valg af sprog gemmes i din browser (local storage), så siden kan huske det. Du kan slette det i dine browserindstillinger."],
+        ["Hosting", "Hosting"],
+        ["The website is hosted by an external hosting provider, which automatically logs technical data such as IP address and time of visit to keep the site running and secure.", "Hjemmesiden hostes hos en ekstern udbyder, som automatisk logger tekniske data som IP-adresse og tidspunkt for besøget for at holde siden kørende og sikker."],
+        ["Your rights", "Dine rettigheder"],
+        ["You have the right to see the data I have about you, to have it corrected or deleted, and to object to its use. Write to me by email.", "Du har ret til at se de data, jeg har om dig, få dem rettet eller slettet og gøre indsigelse mod brugen af dem. Skriv til mig på e-mail."],
+        ["You can also complain to the Danish Data Protection Agency (Datatilsynet):", "Du kan også klage til Datatilsynet:"],
+
+        // projects page (header + honest labels)
+        ["Client project", "Kundeprojekt"],
+        ["Learning project", "Læringsprojekt"]
+    ];
     var DICT = {};
     ROWS.forEach(function (r) { DICT[r[0]] = { de: r[1], da: r[2], uk: r[3] }; });
+    ROWS_DA.forEach(function (r) { DICT[r[0]] = { da: r[1] }; });
 
     var NAMES = { en: 'English', de: 'Deutsch', da: 'Dansk', uk: 'Українська' };
     var SKIP = '.reviews, #reviews-summary, #review-error, #review-ok, .lang, .rating-value, [data-clock], [data-copyright]';
-    var cur = 'en';
+    var cur = 'da';
     try { var saved = localStorage.getItem('lang'); if (LANGS.indexOf(saved) > -1) cur = saved; } catch (_) { }
 
     function norm(s) { return s.replace(/\s+/g, ' ').trim(); }

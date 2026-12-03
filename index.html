@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="da">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Nikita Yeltsov — Frontend Developer</title>
-    <meta name="description" content="Portfolio of Nikita Yeltsov, frontend developer.">
+    <title>Nikita Yeltsov — Websites for small businesses in Denmark</title>
+    <meta name="description" content="Simple, fast websites for salons, cafés, workshops and other small businesses in Denmark. A one-page site from 2,500 kr., ready in 1–3 days.">
     <meta name="theme-color" content="#f6f5f2">
     <link rel="preload" href="fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -14,11 +14,8 @@
     <link rel="stylesheet" href="css/pages.css">
     <link rel="stylesheet" href="css/reviews.css">
     <script>try { if (sessionStorage.getItem("pt")) { sessionStorage.removeItem("pt"); document.documentElement.classList.add("pt-arrive") } } catch (e) { }</script>
-    <script src="js/config.js"></script>
-    <script src="js/api.js"></script>
     <script src="js/i18n.js" defer></script>
     <script src="js/main.js" defer></script>
-    <script src="js/reviews.js" defer></script>
 </head>
 
 <body>
@@ -27,23 +24,21 @@
         <div class="container header__inner">
             <a class="brand" href="#top" aria-label="Nikita Yeltsov">
                 <span class="brand__name">Nikita Yeltsov</span>
-                <span class="brand__role">Frontend Engineer</span>
+                <span class="brand__role">Web developer</span>
             </a>
             <nav class="nav" id="menu" aria-label="Main navigation">
-                <a class="nav__link" href="#projects"><span>Works</span></a>
-                <a class="nav__link" href="#philosophy"><span>Philosophy</span></a>
-                <a class="nav__link" href="#services"><span>Services</span></a>
-                <a class="nav__link" href="#reviews">Review</a>
+                <a class="nav__link" href="#prices"><span>Prices</span></a>
+                <a class="nav__link" href="#projects"><span>Examples</span></a>
+                <a class="nav__link" href="#process"><span>How it works</span></a>
+                <a class="nav__link" href="#reviews"><span>Reviews</span></a>
                 <a class="nav__link" href="#contact"><span>Contact</span></a>
             </nav>
             <div class="header__actions">
                 <div class="lang" role="group" aria-label="Language">
-                    <button class="lang__button" type="button" data-lang="en" aria-pressed="true">EN</button>
-                    <button class="lang__button" type="button" data-lang="de" aria-pressed="false">DE</button>
-                    <button class="lang__button" type="button" data-lang="da" aria-pressed="false">DA</button>
-                    <button class="lang__button" type="button" data-lang="uk" aria-pressed="false">UA</button>
+                    <button class="lang__button" type="button" data-lang="da" aria-pressed="true">DA</button>
+                    <button class="lang__button" type="button" data-lang="en" aria-pressed="false">EN</button>
                 </div>
-                <a class="button button--primary button--small" href="#contact"><span>Initiate Brief</span></a>
+                <a class="button button--primary button--small" href="tel:+4555239862"><span>Call me</span></a>
                 <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false"
                     aria-controls="menu"><span class="icon icon--menu" aria-hidden="true"></span><span
                         class="icon icon--close" aria-hidden="true"></span></button>
@@ -57,27 +52,28 @@
             <div class="container hero__grid">
                 <div class="hero__copy">
                     <p class="crumbs"><span>Denmark</span><span class="icon icon--chevron-right"
-                            aria-hidden="true"></span><span>Portfolio &amp; Selected Works</span></p>
-                    <h1 class="hero__title">Disciplined code / intentional design.</h1>
-                    <p class="hero__lead">Frontend developer dedicated to building tactile, responsive web spaces where
-                        Scandinavian minimalism meets high-performance React &amp; Next.js architecture.</p>
+                            aria-hidden="true"></span><span>Websites for small businesses</span></p>
+                    <h1 class="hero__title">A website that brings you customers.</h1>
+                    <p class="hero__lead">I'm Nikita, a web developer in Denmark. I build simple, fast websites for
+                        salons, cafés, workshops and other local businesses. A one-page site is ready in 1–3 days.</p>
                     <div class="hero__actions">
-                        <a class="button button--primary" href="#projects"><span>Explore Selected Works</span><span
+                        <a class="button button--primary" href="#prices"><span>See prices</span><span
                                 class="icon icon--arrow-down" aria-hidden="true"></span></a>
-                        <a class="button button--secondary" href="#philosophy"><span>Read Architecture Notes</span></a>
+                        <a class="button button--secondary" href="tel:+4555239862"><span class="icon icon--phone"
+                                aria-hidden="true"></span><span>+45 55 23 98 62</span></a>
                     </div>
                     <dl class="stats">
                         <div class="stat">
-                            <dt class="stat__label">Performance</dt>
-                            <dd class="stat__value">100%</dd>
+                            <dt class="stat__label">One-page site</dt>
+                            <dd class="stat__value">1–3 days</dd>
                         </div>
                         <div class="stat">
-                            <dt class="stat__label">Architecture</dt>
-                            <dd class="stat__value">Full-Stack</dd>
+                            <dt class="stat__label">Price from</dt>
+                            <dd class="stat__value">2.500 kr.</dd>
                         </div>
                         <div class="stat">
                             <dt class="stat__label">Languages</dt>
-                            <dd class="stat__value">EN / DE / DA / UA</dd>
+                            <dd class="stat__value">DA / EN</dd>
                         </div>
                     </dl>
                 </div>
@@ -89,291 +85,221 @@
                     <div class="profile__footer">
                         <div>
                             <span class="profile__name">Nikita Yeltsov</span>
-                            <span class="profile__role">Frontend Engineer &amp; Architect</span>
+                            <span class="profile__role">Web developer in Denmark</span>
                         </div>
-                        <span class="profile__badge"><span class="icon icon--settings" aria-hidden="true"></span></span>
+                        <span class="profile__badge"><span class="icon icon--monitor" aria-hidden="true"></span></span>
                     </div>
                 </aside>
             </div>
         </section>
 
-        <!-- PHILOSOPHY -->
-        <section class="section section--alt philosophy" id="philosophy">
+        <!-- BENEFITS -->
+        <section class="section section--alt philosophy" id="benefits">
             <div class="container">
                 <div class="philosophy__top">
                     <div class="philosophy__label">
-                        <strong>Design Philosophy</strong>
-                        <span>Scandinavian Functionalism</span>
+                        <strong>Why a website?</strong>
+                        <span>Customers search before they call</span>
                     </div>
                     <div>
-                        <blockquote>
-                            <p class="quote">“Good design is as little design as possible. Great code is invisible,
-                                performant, and enduring.”</p>
-                        </blockquote>
-                        <p class="philosophy__text">Derived from Dieter Rams and honed through Scandinavian
-                            architectural practice, my engineering ethos prioritizes content clarity over decorative
-                            clutter. Zero extraneous DOM nodes, zero runtime friction.</p>
+                        <p class="quote">Most people look you up on their phone before they book, call or drop by.</p>
+                        <p class="philosophy__text">A clear website shows what you offer, what it costs and how to reach
+                            you — so new customers choose you instead of the place next door.</p>
                     </div>
                 </div>
                 <ul class="features">
                     <li class="feature">
-                        <div class="feature__head"><span class="eyebrow">Performance</span><span
+                        <div class="feature__head"><span class="eyebrow">Mobile</span><span
+                                class="icon icon--monitor" aria-hidden="true"></span></div>
+                        <h3>Looks good on every phone</h3>
+                        <p>Fast loading and easy to read on mobile, tablet and computer.</p>
+                    </li>
+                    <li class="feature">
+                        <div class="feature__head"><span class="eyebrow">Contact</span><span
+                                class="icon icon--phone" aria-hidden="true"></span></div>
+                        <h3>Easy to reach you</h3>
+                        <p>Call button, address with map, opening hours and a link to your booking.</p>
+                    </li>
+                    <li class="feature">
+                        <div class="feature__head"><span class="eyebrow">Google</span><span
                                 class="icon icon--gauge" aria-hidden="true"></span></div>
-                        <h3>100% Core Web Vitals</h3>
-                        <p>Fast paint cycles, lean static assets and accessible, semantic markup from the very first
-                            commit.</p>
-                    </li>
-                    <li class="feature">
-                        <div class="feature__head"><span class="eyebrow">Engineering</span><span
-                                class="icon icon--terminal" aria-hidden="true"></span></div>
-                        <h3>Strict TypeScript</h3>
-                        <p>Typed components and typed content files. Deterministic, defensive compile-time safety across
-                            the interface.</p>
-                    </li>
-                    <li class="feature">
-                        <div class="feature__head"><span class="eyebrow">Localization</span><span
-                                class="icon icon--language" aria-hidden="true"></span></div>
-                        <h3>Multilingual Delivery</h3>
-                        <p>Fluid localization for Nordic and global audiences — English, German, Danish and Ukrainian —
-                            built in from the first line.</p>
+                        <h3>Easier to find on Google</h3>
+                        <p>Correct titles, descriptions and structure, so Google understands what you offer and where.
+                        </p>
                     </li>
                 </ul>
             </div>
         </section>
 
-        <!-- WORKS -->
-        <section class="section" id="projects">
+        <!-- PRICES -->
+        <section class="section" id="prices">
             <div class="container">
                 <header class="section-head">
                     <div>
-                        <span class="eyebrow">Works &amp; Case Studies</span>
-                        <h2>Selected Architectures</h2>
+                        <span class="eyebrow">Prices</span>
+                        <h2>Clear prices, no surprises</h2>
                     </div>
-                    <p class="section-head__text">A curated selection of production systems and client platforms
-                        engineered with high fidelity, structural clarity and responsive precision.</p>
+                    <p class="section-head__text">You get a fixed price before I start. The prices below are starting
+                        prices — the final price depends on how much content and how many pages you need.</p>
+                </header>
+                <ul class="services">
+                    <li class="service">
+                        <span class="eyebrow">Start</span>
+                        <h3>One-page site</h3>
+                        <p class="service__price"><span>from</span> 2.500 kr.</p>
+                        <ul class="service__list">
+                            <li>One page with your services, prices and opening hours</li>
+                            <li>Address, map and call button</li>
+                            <li>Works on mobile and computer</li>
+                            <li>Danish or English</li>
+                        </ul>
+                        <p class="service__timeline">Ready in 1–3 days</p>
+                    </li>
+                    <li class="service service--featured">
+                        <span class="eyebrow">Standard</span>
+                        <h3>Business site</h3>
+                        <p class="service__price"><span>from</span> 4.500 kr.</p>
+                        <ul class="service__list">
+                            <li>Everything in Start</li>
+                            <li>Up to 5 pages (e.g. services, gallery, about, contact)</li>
+                            <li>Danish and English</li>
+                            <li>Basic Google setup (titles, descriptions, map)</li>
+                        </ul>
+                        <p class="service__timeline">Ready in about 1 week</p>
+                    </li>
+                    <li class="service">
+                        <span class="eyebrow">Plus</span>
+                        <h3>Site with booking</h3>
+                        <p class="service__price"><span>from</span> 7.500 kr.</p>
+                        <ul class="service__list">
+                            <li>Everything in Standard</li>
+                            <li>Online booking or a link to your booking system</li>
+                            <li>Reviews section</li>
+                            <li>Help with your Google Business profile</li>
+                        </ul>
+                        <p class="service__timeline">Ready in 1–2 weeks</p>
+                    </li>
+                </ul>
+                <p class="prices-note">All packages include 30 days of free small fixes after launch. Domain and
+                    hosting are paid by you directly to the provider — I help you set it up. Already have a website?
+                    I can also update or redesign it — ask for a price.</p>
+            </div>
+        </section>
+
+        <!-- EXAMPLES -->
+        <section class="section section--alt" id="projects">
+            <div class="container">
+                <header class="section-head">
+                    <div>
+                        <span class="eyebrow">Examples</span>
+                        <h2>Websites I have built</h2>
+                    </div>
+                    <p class="section-head__text">A real client site and concept sites, so you can see what your
+                        website could look like.</p>
                 </header>
                 <div class="works">
-                    <article class="work work--reverse" id="work-tide" data-category="interactive">
+                    <article class="work" id="work-prima" data-category="client">
                         <div class="work__media">
-                            <span class="work__badge">Featured Monograph</span>
-                            <div class="work__frame"><img class="work__image" src="img/TIDE.png"
-                                    alt="TIDE project preview" loading="lazy" decoding="async"></div>
+                            <span class="work__badge">Real client</span>
+                            <div class="work__frame"><img class="work__image" src="img/PRIMA.png"
+                                    alt="Prima Rengøring website preview" loading="lazy" decoding="async"></div>
                         </div>
                         <div class="work__body">
-                            <div class="work__meta"><span>Editorial Experience</span><span
-                                    class="work__meta-right"><span>2024</span><span>Production</span></span></div>
-                            <h3 class="work__title display">TIDE</h3>
-                            <p class="work__subtitle">Concept Visual Storytelling &amp; Fluid Motion</p>
-                            <p class="work__text">A concept landing page built to practice visual storytelling. The
-                                challenge was making a calm, minimal design feel alive without hurting performance, so I
-                                used Framer Motion for subtle animations within a Next.js and TypeScript setup.</p>
-                            <ul class="tags" aria-label="Technologies">
-                                <li class="tag">Next.js</li>
-                                <li class="tag">React</li>
-                                <li class="tag">TypeScript</li>
-                                <li class="tag">Framer Motion</li>
-                                <li class="tag">CSS</li>
-                                <li class="tag">Vercel</li>
-                            </ul>
-                            <div class="work__actions"><a class="button button--light"
-                                    href="https://tide-topaz-three.vercel.app" target="_blank"
-                                    rel="noopener noreferrer"><span>Live Demonstration</span><span
-                                        class="icon icon--arrow-up-right" aria-hidden="true"></span></a><a
-                                    class="button button--ghost" href="https://github.com/NikitaYmedia/tide"
-                                    target="_blank" rel="noopener noreferrer"><span>View Source</span><span
-                                        class="icon icon--code" aria-hidden="true"></span></a></div>
+                            <div class="work__meta"><span>Cleaning company · Denmark</span><span
+                                    class="work__meta-right"><span>Live website</span></span></div>
+                            <h3 class="work__title display">PRIMA RENGØRING</h3>
+                            <p class="work__subtitle">Website for a cleaning company</p>
+                            <p class="work__text">The company's main website today. A clear, simple site that explains
+                                the services and makes it easy for customers to get in touch.</p>
+                            <div class="work__actions"><a class="button button--light" href="http://primarengoring.dk"
+                                    target="_blank" rel="noopener noreferrer"><span>See the website</span><span
+                                        class="icon icon--arrow-up-right" aria-hidden="true"></span></a></div>
                         </div>
                     </article>
-                    <article class="work" id="work-klip" data-category="client">
+                    <article class="work work--reverse" id="work-klip" data-category="concept">
                         <div class="work__media">
-                            <span class="work__badge">Danish Commerce</span>
-                            <div class="work__frame"><img class="work__image" src="img/image copy 4.png"
-                                    alt="Klip &amp; Ro project preview" loading="lazy" decoding="async"></div>
+                            <span class="work__badge">Concept</span>
+                            <div class="work__frame"><img class="work__image" src="img/123123.png"
+                                    alt="Hair salon website preview" loading="lazy" decoding="async"></div>
                         </div>
                         <div class="work__body">
-                            <div class="work__meta"><span>Client Platform · Denmark</span><span
-                                    class="work__meta-right"><span>2024</span><span>Bilingual</span></span></div>
+                            <div class="work__meta"><span>Hair salon</span><span
+                                    class="work__meta-right"><span>Concept project</span></span></div>
+                            <h3 class="work__title display">KLIP &amp; RO</h3>
+                            <p class="work__subtitle">Website for a hair salon</p>
+                            <p class="work__text">Services and prices, team, photo gallery and online booking — an
+                                example of what a salon website can look like.</p>
+                            <div class="work__actions"><a class="button button--light"
+                                    href="https://hairsalon-pi.vercel.app" target="_blank"
+                                    rel="noopener noreferrer"><span>See the website</span><span
+                                        class="icon icon--arrow-up-right" aria-hidden="true"></span></a></div>
+                        </div>
+                    </article>
+                    <article class="work" id="work-luxestate" data-category="concept">
+                        <div class="work__media">
+                            <span class="work__badge">Concept</span>
+                            <div class="work__frame"><img class="work__image" src="img/image copy 4.png"
+                                    alt="Real estate website preview" loading="lazy" decoding="async"></div>
+                        </div>
+                        <div class="work__body">
+                            <div class="work__meta"><span>Real estate</span><span
+                                    class="work__meta-right"><span>Concept project</span></span></div>
                             <h3 class="work__title display">LUXESTATE</h3>
-                            <p class="work__subtitle">Premium real estate platform</p>
-                            <p class="work__text">A multi-page real estate website built from my own mockups with HTML,
-                                CSS and vanilla JavaScript. It has a home page, a property catalog with live filters, a
-                                property details page and an animated login form. The site works in English and German.
-
-                                What I solved:
-
-                                Built a translation system from scratch that switches all texts and prices and remembers
-                                the language.
-                                Made filtering work across pages: the home page search passes its filters to the
-                                catalog.
-                                Drew all icons, the map, the floor plan and the animations in pure CSS.</p>
-                            <ul class="tags" aria-label="Technologies">
-                                <li class="tag">HTML</li>
-                                <li class="tag">JavaScript</li>
-                                <li class="tag">CSS</li>
-                                <li class="tag">Vercel</li>
-                                <li class="tag">GitHub</li>
-                            </ul>
+                            <p class="work__subtitle">Website with catalogue and filters</p>
+                            <p class="work__text">A multi-page site with a property catalogue, search filters, detail
+                                pages and a language switcher.</p>
                             <div class="work__actions"><a class="button button--light"
                                     href="https://housrent-dusky.vercel.app/index.html" target="_blank"
-                                    rel="noopener noreferrer"><span>Live Demonstration</span><span
-                                        class="icon icon--arrow-up-right" aria-hidden="true"></span></a><a
-                                    class="button button--ghost" href="https://github.com/NikitaYmedia/housrent"
-                                    target="_blank" rel="noopener noreferrer"><span>View Source</span><span
-                                        class="icon icon--code" aria-hidden="true"></span></a></div>
-                        </div>
-                    </article>
-                    <article class="work work--reverse" id="work-auth" data-category="fullstack">
-                        <div class="work__media">
-                            <span class="work__badge">Full-Stack Infrastructure</span>
-                            <div class="work__frame"><img class="work__image" src="img/image copy 3.png"
-                                    alt="User Authentication App preview" loading="lazy" decoding="async"></div>
-                        </div>
-                        <div class="work__body">
-                            <div class="work__meta"><span>Security Engine &amp; Full-Stack</span><span
-                                    class="work__meta-right"><span>2024</span><span>PostgreSQL</span></span></div>
-                            <h3 class="work__title display">AUTH &amp; SECURITY</h3>
-                            <p class="work__subtitle">Resilient Full-Stack Authentication</p>
-                            <p class="work__text">A full-stack app where users can register and log in. The main task
-                                was handling credentials safely: passwords are hashed with bcrypt, sessions are managed
-                                with express-session, and user data is stored in PostgreSQL (Neon).</p>
-                            <ul class="tags" aria-label="Technologies">
-                                <li class="tag">Node.js</li>
-                                <li class="tag">Express</li>
-                                <li class="tag">PostgreSQL</li>
-                                <li class="tag">Neon</li>
-                                <li class="tag">bcrypt</li>
-                                <li class="tag">express-session</li>
-                            </ul>
-                            <div class="work__actions"><a class="button button--light"
-                                    href="https://github.com/NikitaYmedia/user-auth-app" target="_blank"
-                                    rel="noopener noreferrer"><span>View Repository</span><span
+                                    rel="noopener noreferrer"><span>See the website</span><span
                                         class="icon icon--arrow-up-right" aria-hidden="true"></span></a></div>
                         </div>
                     </article>
                 </div>
                 <div class="works-more">
                     <div>
-                        <strong>Complete Architectural Works</strong>
-                        <span>Production platforms, client sites and learning projects.</span>
+                        <strong>More projects</strong>
+                        <span>Client sites, concepts and technical projects.</span>
                     </div>
-                    <a class="button button--primary" href="projects.html" data-transition><span>Explore Full Project
-                            Archive</span><span class="count">9</span><span class="icon icon--arrow-right"
-                            aria-hidden="true"></span></a>
+                    <a class="button button--primary" href="projects.html" data-transition><span>See all
+                            projects</span><span class="icon icon--arrow-right" aria-hidden="true"></span></a>
                 </div>
             </div>
         </section>
 
-        <!-- STACK -->
-        <section class="section section--dark" id="skills">
+        <!-- PROCESS -->
+        <section class="section section--dark process" id="process">
             <div class="container">
                 <header class="section-head">
                     <div>
-                        <span class="eyebrow">Technical Foundation</span>
-                        <h2>Technical Stack</h2>
+                        <span class="eyebrow">How it works</span>
+                        <h2>From first call to finished website</h2>
                     </div>
                 </header>
-                <ul class="stack__grid">
+                <ol class="stack__grid">
                     <li class="layer">
-                        <span class="eyebrow">Layer 01</span>
-                        <h3>Core Interface</h3>
-                        <p class="layer__text">The indestructible foundation of semantic markup and mathematical CSS
-                            logic.</p>
-                        <ul class="chips">
-                            <li class="chip">HTML</li>
-                            <li class="chip">CSS</li>
-                            <li class="chip">JavaScript</li>
-                        </ul>
-                        <p class="layer__level">Master Craftsman</p>
+                        <span class="eyebrow">Step 01</span>
+                        <h3>A short talk</h3>
+                        <p class="layer__text">We talk for 15 minutes about your business and what the website should
+                            do. Free and without obligation.</p>
                     </li>
                     <li class="layer">
-                        <span class="eyebrow">Layer 02</span>
-                        <h3>Framework Ecosystem</h3>
-                        <p class="layer__text">Reactive declarative components and modern server-side hydration
-                            runtimes.</p>
-                        <ul class="chips">
-                            <li class="chip">TypeScript</li>
-                            <li class="chip">React</li>
-                            <li class="chip">Next.js</li>
-                            <li class="chip">Vite</li>
-                        </ul>
-                        <p class="layer__level">Production Proven</p>
+                        <span class="eyebrow">Step 02</span>
+                        <h3>Fixed price</h3>
+                        <p class="layer__text">You get a clear offer with a fixed price and a date. You send texts,
+                            logo and photos — or I help you with them.</p>
                     </li>
                     <li class="layer">
-                        <span class="eyebrow">Layer 03</span>
-                        <h3>Backend &amp; Persistence</h3>
-                        <p class="layer__text">Pragmatic data layers, secure endpoints, and relational persistence.</p>
-                        <ul class="chips">
-                            <li class="chip">Supabase</li>
-                            <li class="chip">PostgreSQL</li>
-                            <li class="chip">REST API</li>
-                            <li class="chip">Node.js</li>
-                        </ul>
-                        <p class="layer__level">End-to-End Ready</p>
+                        <span class="eyebrow">Step 03</span>
+                        <h3>You see it before launch</h3>
+                        <p class="layer__text">You get a preview link and can ask for changes until you are happy.</p>
                     </li>
                     <li class="layer">
-                        <span class="eyebrow">Layer 04</span>
-                        <h3>Design &amp; Aesthetics</h3>
-                        <p class="layer__text">Museum-grade typography balance, high contrast, and accessible
-                            interfaces.</p>
-                        <ul class="chips">
-                            <li class="chip">Figma</li>
-                            <li class="chip">Responsive design</li>
-                            <li class="chip">Accessibility</li>
-                            <li class="chip">Clean code</li>
-                        </ul>
-                        <p class="layer__level">Nordic Standard</p>
+                        <span class="eyebrow">Step 04</span>
+                        <h3>Launch and support</h3>
+                        <p class="layer__text">The website goes online on your domain. Small fixes are free for 30
+                            days.</p>
                     </li>
-                </ul>
-                <ul class="chips stack__tools" aria-label="Tools">
-                    <li class="chip">Git</li>
-                    <li class="chip">GitHub</li>
-                    <li class="chip">Vercel</li>
-                    <li class="chip">VS Code</li>
-                </ul>
-            </div>
-        </section>
-
-        <!-- SERVICES -->
-        <section class="section" id="services">
-            <div class="container">
-                <header class="section-head">
-                    <div>
-                        <span class="eyebrow">Services &amp; Engagement</span>
-                        <h2>Solutions engineered with Danish restraint</h2>
-                    </div>
-                    <div class="section-head__text">
-                        <p>We build websites for people and businesses who need a clear, fast and reliable online
-                            presence — from a simple landing page to a full web application. Every project starts with
-                            your goals and ends with a responsive, maintainable site that works well on any device.</p>
-                        <a class="button button--outline button--small" href="#contact"><span>Order a
-                                website</span><span class="icon icon--arrow-right" aria-hidden="true"></span></a>
-                    </div>
-                </header>
-                <ul class="services">
-                    <li class="service">
-                        <span class="service__icon"><span class="icon icon--chevron-up"
-                                aria-hidden="true"></span></span>
-                        <span class="eyebrow">Engagement 01</span>
-                        <h3>Landing pages &amp; business sites</h3>
-                        <p>Clean, responsive sites that explain what you do and make it easy for customers to contact
-                            you.</p>
-                        <p class="service__timeline">Timeline: 3–6 Weeks</p>
-                    </li>
-                    <li class="service">
-                        <span class="service__icon"><span class="icon icon--monitor" aria-hidden="true"></span></span>
-                        <span class="eyebrow">Engagement 02</span>
-                        <h3>Web applications</h3>
-                        <p>Interactive apps with React, Next.js and TypeScript, connected to databases and APIs.</p>
-                        <p class="service__timeline">Timeline: 4–10 Weeks</p>
-                    </li>
-                    <li class="service">
-                        <span class="service__icon"><span class="icon icon--sparkles" aria-hidden="true"></span></span>
-                        <span class="eyebrow">Engagement 03</span>
-                        <h3>Redesign &amp; improvements</h3>
-                        <p>Refreshing an existing site: better design, faster loading and a smoother experience.</p>
-                        <p class="service__timeline">Timeline: Sprint or Retainer</p>
-                    </li>
-                </ul>
+                </ol>
             </div>
         </section>
 
@@ -382,11 +308,18 @@
             <div class="container">
                 <header class="section-head">
                     <div>
-                        <span class="eyebrow">Client Feedback</span>
-                        <h2>Client Endorsements</h2>
+                        <span class="eyebrow">Reviews</span>
+                        <h2>What clients say</h2>
                     </div>
                 </header>
                 <ul class="testimonials">
+                    <li class="testimonial">
+                        <p class="testimonial__badge"><span class="icon icon--check-circle"
+                                aria-hidden="true"></span><span>Real client</span></p>
+                        <p class="testimonial__text">Tusind tak Nikita. Godt gået.</p>
+                        <p class="testimonial__name">Raminta Venckuviene</p>
+                        <p class="testimonial__source">Denmark</p>
+                    </li>
                     <li class="testimonial">
                         <p class="testimonial__badge"><span class="icon icon--check-circle"
                                 aria-hidden="true"></span><span>Real client</span></p>
@@ -394,13 +327,6 @@
                             task.</p>
                         <p class="testimonial__name">Nicole Flanagan</p>
                         <p class="testimonial__source">Upwork</p>
-                    </li>
-                    <li class="testimonial">
-                        <p class="testimonial__badge"><span class="icon icon--check-circle"
-                                aria-hidden="true"></span><span>Real client</span></p>
-                        <p class="testimonial__text">Tusind tak Nikita. Godt gået.</p>
-                        <p class="testimonial__name">Raminta Venckuviene</p>
-                        <p class="testimonial__source">Lokalt DK</p>
                     </li>
                 </ul>
             </div>
@@ -411,25 +337,23 @@
             <div class="container">
                 <div class="cta">
                     <div>
-                        <h2>Let’s construct something meaningful.</h2>
-                        <p class="cta__text">Available for selected freelance contracts, architectural frontend
-                            engineering systems, and high-impact digital products. Based in Denmark, operating
-                            worldwide.</p>
+                        <h2>Let's talk about your website.</h2>
+                        <p class="cta__text">Call or write — I usually answer the same day. The first talk is free and
+                            without obligation.</p>
                         <div class="cta__facts">
-                            <a class="cta__fact" href="mailto:nikitaelcov899@gmail.com"><span class="icon icon--mail"
-                                    aria-hidden="true"></span><span>nikitaelcov899@gmail.com</span></a>
                             <a class="cta__fact" href="tel:+4555239862"><span class="icon icon--phone"
                                     aria-hidden="true"></span><span>+45 55 23 98 62</span></a>
+                            <a class="cta__fact" href="mailto:nikitaelcov899@gmail.com"><span class="icon icon--mail"
+                                    aria-hidden="true"></span><span>nikitaelcov899@gmail.com</span></a>
                             <span class="cta__fact"><span class="icon icon--pin"
-                                    aria-hidden="true"></span><span>Denmark</span></span>
+                                    aria-hidden="true"></span><span>All of Denmark</span></span>
                         </div>
                     </div>
                     <div class="cta__actions">
-                        <a class="button button--light" href="mailto:nikitaelcov899@gmail.com"><span>Start a
-                                Conversation</span><span class="icon icon--arrow-right" aria-hidden="true"></span></a>
-                        <a class="button button--ghost" href="cv/Nikita Yeltsov  CV.pdf"
-                            download="Nikita-Yeltsov-CV.pdf"><span>Download Dossier / CV</span><span
-                                class="icon icon--download" aria-hidden="true"></span></a>
+                        <a class="button button--light" href="tel:+4555239862"><span>Call me</span><span
+                                class="icon icon--phone" aria-hidden="true"></span></a>
+                        <a class="button button--ghost" href="mailto:nikitaelcov899@gmail.com"><span>Write an
+                                email</span><span class="icon icon--mail" aria-hidden="true"></span></a>
                         <p class="cta__links"><a href="https://github.com/NikitaYmedia" target="_blank"
                                 rel="noopener noreferrer">GitHub</a><span>/</span><a
                                 href="https://www.linkedin.com/in/nikita-yeltsov-8098643b7" target="_blank"
@@ -444,31 +368,28 @@
         <div class="container">
             <div class="footer__grid">
                 <div>
-                    <h4 class="footer__title">Architecture &amp; Code</h4>
-                    <p class="footer__text">Disciplined digital construction. Focused on high-fidelity typography,
-                        precision interactions, and architectural systems.</p>
+                    <h4 class="footer__title">Nikita Yeltsov</h4>
+                    <p class="footer__text">Web developer in Denmark. Simple, fast websites for small businesses.</p>
                 </div>
                 <div>
-                    <h4 class="footer__title">Network &amp; Sources</h4>
+                    <h4 class="footer__title">Pages</h4>
                     <ul class="footer__list">
-                        <li><a href="https://github.com/NikitaYmedia" target="_blank"
-                                rel="noopener noreferrer">GitHub</a></li>
-                        <li><a href="https://www.linkedin.com/in/nikita-yeltsov-8098643b7" target="_blank"
-                                rel="noopener noreferrer">LinkedIn</a></li>
-                        <li><a href="projects.html">All Projects</a></li>
+                        <li><a href="#prices">Prices</a></li>
+                        <li><a href="projects.html">All projects</a></li>
+                        <li><a href="privatlivspolitik.html">Privacy policy</a></li>
                     </ul>
                 </div>
                 <div>
-                    <h4 class="footer__title">Direct Inquiry</h4>
+                    <h4 class="footer__title">Contact</h4>
                     <ul class="footer__list">
-                        <li><a href="mailto:nikitaelcov899@gmail.com">nikitaelcov899@gmail.com</a></li>
                         <li><a href="tel:+4555239862">+45 55 23 98 62</a></li>
+                        <li><a href="mailto:nikitaelcov899@gmail.com">nikitaelcov899@gmail.com</a></li>
                     </ul>
                 </div>
             </div>
             <div class="footer__bar">
-                <span><span data-copyright></span> <span>Scandinavian Structural Minimalist Edition.</span></span>
-                <span>Crafted with pure semantic rigor</span>
+                <span data-copyright></span>
+                <a href="privatlivspolitik.html">Privacy policy</a>
             </div>
         </div>
     </footer>

@@ -31,13 +31,13 @@
         var setActive = function (hash) {
             spy.forEach(function (a) { a.classList.toggle('is-active', a === map[hash]); });
         };
-        setActive('#projects');
+        setActive('#prices');
         var seen = {};
         var io = new IntersectionObserver(function (entries) {
             entries.forEach(function (en) { seen['#' + en.target.id] = en.isIntersecting; });
-            var order = ['#contact', '#reviews', '#services', '#philosophy', '#projects'];
+            var order = ['#contact', '#reviews', '#process', '#projects', '#prices'];
             for (var i = 0; i < order.length; i++) { if (seen[order[i]]) { setActive(order[i]); return; } }
-            if (window.scrollY < window.innerHeight) setActive('#projects');
+            if (window.scrollY < window.innerHeight) setActive('#prices');
         }, { rootMargin: '-45% 0px -50% 0px' });
         Object.keys(map).forEach(function (h) { var s = document.querySelector(h); if (s) io.observe(s); });
     }

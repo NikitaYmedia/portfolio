@@ -781,3 +781,139 @@ a.cta__fact:hover {
 .button--primary .count {
     background: rgba(255, 255, 255, .18);
 }
+
+/* ---------- Prices (packages) ---------- */
+.service--featured {
+    border-color: var(--ink);
+    box-shadow: 0 18px 40px -28px rgba(0, 0, 0, .35);
+}
+
+.service--featured .eyebrow::after {
+    content: " · Most chosen";
+}
+
+html[lang="da"] .service--featured .eyebrow::after {
+    content: " · Mest valgt";
+}
+
+.service__price {
+    font-family: var(--font-display);
+    font-stretch: 108%;
+    font-weight: 600;
+    font-size: clamp(1.7rem, 2.6vw, 2.2rem);
+    letter-spacing: -.02em;
+    color: var(--ink);
+}
+
+.service .service__price {
+    font-size: clamp(1.7rem, 2.6vw, 2.2rem);
+    line-height: 1.1;
+    color: var(--ink);
+}
+
+.service__price span {
+    margin-right: 6px;
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.service__list {
+    display: grid;
+    gap: 10px;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+}
+
+.service__list li {
+    position: relative;
+    padding-left: 22px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--ink-2);
+}
+
+.service__list li::before {
+    content: "";
+    position: absolute;
+    left: 2px;
+    top: .45em;
+    width: 9px;
+    height: 5px;
+    border-left: 2px solid var(--ok);
+    border-bottom: 2px solid var(--ok);
+    transform: rotate(-45deg);
+}
+
+.service--featured .service__timeline {
+    color: var(--ink);
+    font-weight: 500;
+}
+
+.prices-note {
+    max-width: 62em;
+    margin-top: 24px;
+    font-size: 13px;
+    line-height: 1.7;
+    color: var(--muted);
+}
+
+/* ---------- Footer links ---------- */
+.footer__bar a {
+    color: inherit;
+    transition: color .2s;
+}
+
+.footer__bar a:hover {
+    color: var(--ink);
+}
+
+/* ---------- Legal page (privacy policy) ---------- */
+.legal {
+    max-width: 760px;
+    padding-block: calc(var(--header-h) + clamp(40px, 6vw, 80px)) clamp(40px, 6vw, 80px);
+}
+
+.legal h1 {
+    margin-top: 14px;
+    font-family: var(--font-display);
+    font-stretch: 108%;
+    font-size: clamp(2rem, 4.5vw, 3.2rem);
+    letter-spacing: -.03em;
+}
+
+.legal__updated {
+    margin-top: 10px;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.legal h2 {
+    margin-top: 36px;
+    font-size: 1.15rem;
+    letter-spacing: -.01em;
+}
+
+.legal p {
+    margin-top: 12px;
+    font-size: 14.5px;
+    line-height: 1.75;
+    color: var(--ink-2);
+}
+
+.legal a:not(.back-link) {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.legal .back-link {
+    margin-top: 40px;
+}
+
+/* Process steps are text-only, so they don't need the tall stack cards */
+.process .layer {
+    min-height: 0;
+}

@@ -796,6 +796,10 @@ html[lang="da"] .service--featured .eyebrow::after {
     content: " · Mest valgt";
 }
 
+html[lang="uk"] .service--featured .eyebrow::after {
+    content: " · Найчастіше обирають";
+}
+
 .service__price {
     font-family: var(--font-display);
     font-stretch: 108%;
@@ -811,7 +815,7 @@ html[lang="da"] .service--featured .eyebrow::after {
     color: var(--ink);
 }
 
-.service__price span {
+.service__price .service__from {
     margin-right: 6px;
     font-family: var(--font-body);
     font-size: 12px;

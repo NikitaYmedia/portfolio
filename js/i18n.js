@@ -256,6 +256,10 @@
     /* Small-business pages (index + privacy policy): [English, Dansk] */
     /* Small-business pages: [English, Dansk, Українська] */
     var ROWS_DA = [
+        // home page: Kurs card
+        ["Web app", "Webapp", "Вебзастосунок"],
+        ["A currency converter that compares four sources and shows one fair average rate. It also works as an app on your phone — even offline.", "En valutaomregner, der sammenligner fire kilder og viser én fair gennemsnitskurs. Den virker også som app på din telefon – selv offline.", "Конвертер валют, який порівнює чотири джерела і показує один чесний середній курс. Він також працює як застосунок на телефоні — навіть офлайн."],
+        ["A real client site, a concept site and my own web app, so you can see what I can build for you.", "En rigtig kundeside, en konceptside og min egen webapp, så du kan se, hvad jeg kan lave til dig.", "Справжній клієнтський сайт, концепт-сайт і мій власний вебзастосунок, щоб ви побачили, що я можу створити для вас."],
         // projects page (tidy-up)
         ["All", "Alle", "Усі"],
         ["Client sites", "Kundesider", "Клієнтські сайти"],

@@ -62,21 +62,59 @@
             </div>
             <div class="filters" role="group" aria-label="Filter projects">
                 <button class="filter" type="button" data-filter="all" aria-pressed="true"><span>All Works</span><span
-                        class="count">9</span></button>
+                        class="count">11</span></button>
                 <button class="filter" type="button" data-filter="client" aria-pressed="false"><span>Client
-                        Platforms</span><span class="count">2</span></button>
+                        Platforms</span><span class="count">3</span></button>
                 <button class="filter" type="button" data-filter="fullstack" aria-pressed="false"><span>Full-Stack &amp;
                         Systems</span><span class="count">2</span></button>
                 <button class="filter" type="button" data-filter="interactive" aria-pressed="false"><span>Interactive
                         &amp; Next.js</span><span class="count">3</span></button>
                 <button class="filter" type="button" data-filter="utilities" aria-pressed="false"><span>Utilities &amp;
-                        Mobile</span><span class="count">2</span></button>
+                        Mobile</span><span class="count">3</span></button>
             </div>
         </section>
 
         <section class="container archive">
             <div class="works" id="works">
-                <article class="work" id="work-tide" data-category="interactive">
+                <article class="work" id="work-kurs" data-category="utilities">
+                    <div class="work__media">
+
+                        <div class="work__frame"><img class="work__image" src="img/KURS.jpg"
+                                alt="Kurs currency converter website and phone app preview" loading="lazy"
+                                decoding="async"></div>
+                    </div>
+                    <div class="work__body">
+                        <div class="work__meta"><span>Currency Converter · Web App</span><span
+                                class="work__meta-right"><span>2026</span><span>Live data</span></span></div>
+                        <h3 class="work__title display">KURS</h3>
+                        <p class="work__subtitle">One Fair Rate from Several Sources</p>
+                        <p class="work__text">A currency converter that does not trust a single source. It loads rates
+                            from four free APIs at once, drops values that differ by more than 3% and shows the fair
+                            average, with every source visible. It has a real exchange-rate chart, light and dark
+                            themes, and an installable phone app that works offline. Built from my own mockup with
+                            React and TypeScript; all styling in plain CSS.</p>
+                        <ul class="tags" aria-label="Technologies">
+                            <li class="tag">React</li>
+                            <li class="tag">TypeScript</li>
+                            <li class="tag">Vite</li>
+                            <li class="tag">REST APIs</li>
+                            <li class="tag">PWA</li>
+                            <li class="tag">CSS</li>
+                            <li class="tag">Vercel</li>
+                        </ul>
+                        <div class="work__actions"><a class="button button--light"
+                                href="https://kursexchangervalut.vercel.app/" target="_blank"
+                                rel="noopener noreferrer"><span>Live Demonstration</span><span
+                                    class="icon icon--arrow-up-right" aria-hidden="true"></span></a><a
+                                class="button button--ghost" href="https://kursexchangervalut.vercel.app/app/"
+                                target="_blank" rel="noopener noreferrer"><span>Phone App</span><span
+                                    class="icon icon--arrow-up-right" aria-hidden="true"></span></a><a
+                                class="button button--ghost" href="https://github.com/NikitaYmedia/Kurs-exchanger-valut"
+                                target="_blank" rel="noopener noreferrer"><span>View Source</span><span
+                                    class="icon icon--code" aria-hidden="true"></span></a></div>
+                    </div>
+                </article>
+                <article class="work work--reverse" id="work-tide" data-category="interactive">
                     <div class="work__media">
 
                         <div class="work__frame"><img class="work__image" src="img/TIDE.png" alt="TIDE project preview"
@@ -107,7 +145,7 @@
                                     aria-hidden="true"></span></a></div>
                     </div>
                 </article>
-                <article class="work work--reverse" id="work-klip" data-category="client">
+                <article class="work" id="work-klip" data-category="client">
                     <div class="work__media">
 
                         <div class="work__frame"><img class="work__image" src="img/image copy 4.png"

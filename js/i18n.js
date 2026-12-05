@@ -256,6 +256,14 @@
     /* Small-business pages (index + privacy policy): [English, Dansk] */
     /* Small-business pages: [English, Dansk, Українська] */
     var ROWS_DA = [
+        // Kurs project card (projects page)
+        ["Currency Converter · Web App", "Valutaomregner · webapp", "Конвертер валют · вебзастосунок"],
+        ["Live data", "Live-data", "Живі дані"],
+        ["One Fair Rate from Several Sources", "Én fair kurs fra flere kilder", "Один чесний курс із кількох джерел"],
+        ["A currency converter that does not trust a single source. It loads rates from four free APIs at once, drops values that differ by more than 3% and shows the fair average, with every source visible. It has a real exchange-rate chart, light and dark themes, and an installable phone app that works offline. Built from my own mockup with React and TypeScript; all styling in plain CSS.",
+            "En valutaomregner, der ikke stoler på én enkelt kilde. Den henter kurser fra fire gratis API'er på én gang, sorterer værdier fra, der afviger mere end 3 %, og viser det fair gennemsnit – med alle kilder synlige. Den har en graf med rigtige valutakurser, lyst og mørkt tema og en app til telefonen, der kan installeres og virker offline. Bygget efter mit eget design med React og TypeScript; al styling i ren CSS.",
+            "Конвертер валют, який не покладається на одне джерело. Він одночасно завантажує курси з чотирьох безкоштовних API, відкидає значення, що відрізняються більш ніж на 3%, і показує чесне середнє — з усіма джерелами на виду. Є графік реальних курсів, світла й темна теми та застосунок для телефона, який можна встановити і який працює офлайн. Створено за моїм власним макетом на React і TypeScript; усі стилі — на чистому CSS."],
+        ["Phone App", "App til telefonen", "Застосунок для телефона"],
         ["Nikita Yeltsov — Websites for small businesses in Denmark", "Nikita Yeltsov — Hjemmesider til små virksomheder i Danmark", "Nikita Yeltsov — Сайти для малого бізнесу"],
         ["Simple, fast websites for salons, cafés, workshops and other small businesses in Denmark. A one-page site from 2,500 kr., ready in 1–3 days.", "Enkle, hurtige hjemmesider til frisører, caféer, værksteder og andre små virksomheder i Danmark. En one-page hjemmeside fra 2.500 kr., klar på 1–3 dage.", "Прості та швидкі сайти для салонів, кафе, майстерень та іншого малого бізнесу. Лендінг від 4 000 грн, готовий за 1–3 дні."],
         ["Web developer", "Webudvikler", "Веб-розробник"],

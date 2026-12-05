@@ -315,7 +315,7 @@
             "Конвертер валют, який не покладається на одне джерело. Він одночасно завантажує курси з чотирьох безкоштовних API, відкидає значення, що відрізняються більш ніж на 3%, і показує чесне середнє — з усіма джерелами на виду. Є графік реальних курсів, світла й темна теми та застосунок для телефона, який можна встановити і який працює офлайн. Створено за моїм власним макетом на React і TypeScript; усі стилі — на чистому CSS."],
         ["Phone app", "App til telefonen", "Застосунок для телефона"],
         ["Nikita Yeltsov — Websites for small businesses in Denmark", "Nikita Yeltsov — Hjemmesider til små virksomheder i Danmark", "Nikita Yeltsov — Сайти для малого бізнесу"],
-        ["Simple, fast websites for salons, cafés, workshops and other small businesses in Denmark. A one-page site from 2,500 kr., ready in 1–3 days.", "Enkle, hurtige hjemmesider til frisører, caféer, værksteder og andre små virksomheder i Danmark. En one-page hjemmeside fra 2.500 kr., klar på 1–3 dage.", "Прості та швидкі сайти для салонів, кафе, майстерень та іншого малого бізнесу. Лендінг від 4 000 грн, готовий за 1–3 дні."],
+        ["Simple, fast websites for salons, cafés, workshops and other small businesses in Denmark. A one-page site from 2,500 kr. (about €340), ready in 1–3 days.", "Enkle, hurtige hjemmesider til frisører, caféer, værksteder og andre små virksomheder i Danmark. En one-page hjemmeside fra 2.500 kr., klar på 1–3 dage.", "Прості та швидкі сайти для салонів, кафе, майстерень та іншого малого бізнесу. Лендінг від 4 000 грн, готовий за 1–3 дні."],
         ["Web developer", "Webudvikler", "Веб-розробник"],
         ["Prices", "Priser", "Ціни"],
         ["Examples", "Eksempler", "Приклади"],
@@ -429,9 +429,9 @@
         ["You can also complain to the Danish Data Protection Agency (Datatilsynet):", "Du kan også klage til Datatilsynet:"],
         ["Client project", "Kundeprojekt", "Клієнтський проєкт"],
         ["Learning project", "Læringsprojekt", "Навчальний проєкт"],
-        ["2.500 kr.", "2.500 kr.", "4 000 грн"],
-        ["4.500 kr.", "4.500 kr.", "8 000 грн"],
-        ["7.500 kr.", "7.500 kr.", "14 000 грн"],
+        ["€340", "2.500 kr.", "4 000 грн"],
+        ["€600", "4.500 kr.", "8 000 грн"],
+        ["€1000", "7.500 kr.", "14 000 грн"],
         ["DA / EN", "DA / EN", "UA / EN / DA"]
     ];
     var DICT = {};

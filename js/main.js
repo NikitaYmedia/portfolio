@@ -112,3 +112,12 @@
         img.addEventListener('error', function () { img.remove(); });
     });
 })();
+
+/* Tech stack links: show all projects first, so the linked card is visible */
+document.querySelectorAll('.techstack a[href^="#work-"]').forEach(function (link) {
+    link.addEventListener('click', function () {
+        var target = document.querySelector(link.getAttribute('href'));
+        var all = document.querySelector('.filter[data-filter="all"]');
+        if (target && target.hidden && all) all.click();
+    });
+});

@@ -256,6 +256,13 @@
     /* Small-business pages (index + privacy policy): [English, Dansk] */
     /* Small-business pages: [English, Dansk, Українська] */
     var ROWS_DA = [
+        // projects page: tech stack
+        ["Tech stack", "Teknologier", "Технології"],
+        ["What I work with", "Det arbejder jeg med", "З чим я працюю"],
+        ["The technologies I use — and where you can see them in my projects.", "De teknologier, jeg bruger – og hvor du kan se dem i mine projekter.", "Технології, якими я користуюся, — і де їх можна побачити в моїх проєктах."],
+        ["Every day", "Hver dag", "Щодня"],
+        ["In my projects", "I mine projekter", "У моїх проєктах"],
+        ["Tools", "Værktøjer", "Інструменти"],
         // home page: Kurs card
         ["Web app", "Webapp", "Вебзастосунок"],
         ["A currency converter that compares four sources and shows one fair average rate. It also works as an app on your phone — even offline.", "En valutaomregner, der sammenligner fire kilder og viser én fair gennemsnitskurs. Den virker også som app på din telefon – selv offline.", "Конвертер валют, який порівнює чотири джерела і показує один чесний середній курс. Він також працює як застосунок на телефоні — навіть офлайн."],
